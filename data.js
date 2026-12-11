@@ -208,6 +208,17 @@ var PRODUCTS = [
     "sold": true,
     "photos": [],
     "detail": []
+  },
+  {
+    "code": "B002",
+    "name": "Q",
+    "game": "other",
+    "price": 5000,
+    "sold": false,
+    "photos": [
+      "assets/products/other/B002/1.jpg"
+    ],
+    "detail": []
   }
 ];
 function rupiah(n) {
